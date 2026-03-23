@@ -1,0 +1,18 @@
+{
+  "name": "openclaw-ai-brain",
+  "version": "1.0.0",
+  "description": "AI Hybrid Trading Brain powered by Google Gemini — controls Freqtrade via REST API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.0",
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0",
+    "node-cron": "^3.0.0",
+    "rss-parser": "^3.13.0"
+  }
+}
